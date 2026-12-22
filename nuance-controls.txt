@@ -1,0 +1,27 @@
+[Controller1Mappings]
+; WASD layout for Lunacraft
+; W A S D
+CPAD_UP = KEY_87_0
+CPAD_LEFT = KEY_65_0
+CPAD_DOWN = KEY_83_0
+CPAD_RIGHT = KEY_68_0
+; arrow keys
+DPAD_UP = KEY_38_0
+DPAD_DOWN = KEY_40_0
+DPAD_LEFT = KEY_37_0
+DPAD_RIGHT = KEY_39_0
+; E
+A = KEY_69_0
+; Q
+R = KEY_81_0
+; Space
+B = KEY_32_0
+; F
+L = KEY_70_0
+; Tab
+NUON = KEY_9_0
+; Enter
+START = KEY_13_0
+; analog stick of a gamepad
+ANALOG_X = JOYAXIS_0_1
+ANALOG_Y = JOYAXIS_1_0
